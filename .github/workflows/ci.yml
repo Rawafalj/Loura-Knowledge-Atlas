@@ -26,7 +26,7 @@ jobs:
         with:
           version: 0.11.28
           enable-cache: true
-      - uses: actions/setup-python@v6.3.0
+      - uses: actions/setup-python@v7.0.0
         with:
           python-version: "3.12.13"
       - run: pnpm install --frozen-lockfile
@@ -54,7 +54,7 @@ jobs:
         with:
           version: 0.11.28
           enable-cache: true
-      - uses: actions/setup-python@v6.3.0
+      - uses: actions/setup-python@v7.0.0
         with:
           python-version: "3.12.13"
       - run: pnpm install --frozen-lockfile
